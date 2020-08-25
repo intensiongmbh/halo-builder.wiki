@@ -10,10 +10,23 @@ The HTTP method to use for the call, defined in [[RFC2616](https://tools.ietf.or
 Media type of the object that is sent with the call, which is an OPTIONAL attribute. If this attribute is not available, the media type "application/json" SHOULD be assumed.
 
 **query**
-Boolean flag, which determines whether the object described in properties should be passed in path parameters (`true`) or in the body of the HTTP call (`false`/`null`). This is an OPTIONAL attribute. If it is missing, the value SHOULD be interpreted as `false`.
+Boolean flag, which determines whether the object described in properties should be passed in path parameters (**`true`**) or in the body of the HTTP call (**`false`**/**`null`**). This is an OPTIONAL attribute. If it is missing, the value SHOULD be interpreted as **`false`**.
 
 **title**
 Contains a multilingual representation of the link, as described in [chapter 2](https://github.com/ingokuba/halo-builder/wiki#2-multilingualism). This is an OPTIONAL attribute.
 
 **properties**
-List of descriptions for the attributes of the object that is sent with the call. This is attribute is REQUIRED and MUST contain at least one element. The elements are of type Property. 
+List of descriptions for the attributes of the object that is sent with the call. This is attribute is REQUIRED and MUST contain at least one element. The elements are of type Property.
+
+```
+{
+  "method": "PUT",
+  "name": "edit",
+  "contentType": "application/halo+json",
+  "title": {
+    "en": "Update",
+    "de": "Speichern"
+  },
+  "properties": [...]
+}
+```
