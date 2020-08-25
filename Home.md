@@ -35,6 +35,13 @@ A HALO document uses the JSON format described in [[RFC4627](https://tools.ietf.
 {
   "links": {...},
   "messages": [...],
-  "data": {...} / [...]
+  "data": {...}
+}
+```
+```
+{
+  "links": {...},
+  "messages": [...],
+  "data": [...]
 }
 ```
