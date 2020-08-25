@@ -28,8 +28,8 @@ Translation in the corresponding language.
 
 A HALO document uses the JSON format described in [[RFC4627](https://tools.ietf.org/html/rfc4627)] and uses the media type "application/halo+json". Each response MUST be a HALO entity described by three reserved attributes:
 1. "links": Contains [links](https://github.com/ingokuba/halo-builder/wiki/Link) to other resources. This is an OPTIONAL element.
-2. "data": Contains the actual data of the resource. This attribute can be single- or multi-value. This attribute is REQUIRED, but can contain an empty JSON object or array. The structure depends on the template of the call.
-3. "messages": Contains messages, which inform about error cause or success of a call. This is an OPTIONAL element. In case of an error there is always a JSON array with at least one element.
+2. "data": Contains the actual data of the resource. This attribute can be single- or multi-valued. This attribute is REQUIRED, but can contain an empty JSON object or array. The structure depends on the template of the call.
+3. "messages": Contains [messages](https://github.com/ingokuba/halo-builder/wiki/Message), which inform about error cause or success of a call. This is an OPTIONAL element. In case of an error there is always a JSON array with at least one element.
 
 ```
 {
