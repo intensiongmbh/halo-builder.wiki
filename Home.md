@@ -31,17 +31,33 @@ A HALO document uses the JSON format described in [[RFC4627](https://tools.ietf.
 2. "data": Contains the actual data of the resource. This attribute can be single- or multi-valued. This attribute is REQUIRED, but can contain an empty JSON object or array. The structure depends on the template of the call.
 3. "messages": Contains [messages](https://github.com/ingokuba/halo-builder/wiki/Message), which inform about error cause or success of a call. This is an OPTIONAL element. In case of an error there is always a JSON array with at least one element.
 
-```
+<table>
+<tr>
+<th>single-valued data</th>
+<th>multi-valued data</th>
+</tr>
+<tr>
+
+<td>
+<pre>
 {
   "links": {...},
   "messages": [...],
   "data": {...}
 }
-```
-```
+</pre>
+</td>
+
+<td>
+<pre>
 {
-  "links": {...},
-  "messages": [...],
-  "data": [...]
+    "links": {...},
+    "messages": [...],
+    "data": [...]
 }
-```
+</pre>
+</td>
+
+</tr>
+</table>
+
