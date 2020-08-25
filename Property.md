@@ -29,3 +29,21 @@ Describes the structure of the complex attribute if it is of type `OBJECT` and i
 
 **link**
 Describes the actions on the complex attribute if it is of type `OBJECT`. This is an OPTIONAL attribute and is of type [_Link_](https://github.com/ingokuba/halo-builder/wiki/Link). If this attribute is missing, it SHOULD be assumed that the object is created when the resource is saved. If a template with the _GET_ method is available, it SHOULD be assumed that the object can be searched for with the specified properties. If a template with the _POST_ method is present, it SHOULD be assumed that the object can be created with the given properties.
+
+```
+"properties": [
+    {
+        "name": "fullName",
+        "required": true,
+        "title": {
+            "en": "Full name of the person",
+            "de": "Voller Name der Person"
+        }
+    },
+    {
+        "name": "supervisor",
+        "type": "OBJECT",
+        "link": {...}
+    }
+]
+```
