@@ -25,7 +25,7 @@ Boolean flag, which determines whether the attribute is read-only and therefore 
 Contains a multilingual representation of the attribute, as described in [chapter 2](https://github.com/ingokuba/halo-builder/wiki#2-multilingualism). This is an OPTIONAL attribute.
 
 **properties**
-Describes the structure of the complex attribute if it is of type `OBJECT` and is only REQUIRED in this case. It MUST contain at least one element which is also of the type _Property_.
+Describes the structure of the complex attribute if it is of type `OBJECT` and is only REQUIRED in this case. It MUST contain at least one element which is also of the type [_Property_](https://github.com/ingokuba/halo-builder/wiki/Property).
 
 **link**
-Describes the actions on the complex attribute if it is of type `OBJECT`. This is an OPTIONAL attribute. If this attribute is missing, it SHOULD be assumed that the object is created when the resource is saved. If a template with the _GET_ method is available, it SHOULD be assumed that the object can be searched for with the specified properties. If a template with the _POST_ method is present, it SHOULD be assumed that the object can be created with the given properties.
+Describes the actions on the complex attribute if it is of type `OBJECT`. This is an OPTIONAL attribute and is of type [_Link_](https://github.com/ingokuba/halo-builder/wiki/Link). If this attribute is missing, it SHOULD be assumed that the object is created when the resource is saved. If a template with the _GET_ method is available, it SHOULD be assumed that the object can be searched for with the specified properties. If a template with the _POST_ method is present, it SHOULD be assumed that the object can be created with the given properties.
