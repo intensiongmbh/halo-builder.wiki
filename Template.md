@@ -16,7 +16,7 @@ Boolean flag, which determines whether the object described in properties should
 Contains a multilingual representation of the link, as described in [chapter 2](https://github.com/ingokuba/halo-builder/wiki#2-multilingualism). This is an OPTIONAL attribute.
 
 **properties**
-List of descriptions for the attributes of the object that is sent with the call. This is attribute is REQUIRED and MUST contain at least one element. The elements are of type Property.
+List of descriptions for the attributes of the object that is sent with the call. This is attribute is REQUIRED and MUST contain at least one element. The elements are of type [Property](https://github.com/ingokuba/halo-builder/wiki/Property).
 
 ```
 {
