@@ -13,7 +13,7 @@ Media type of the object that is sent with the call, which is an OPTIONAL attrib
 Boolean flag, which determines whether the object described in properties should be passed in path parameters (**`true`**) or in the body of the HTTP call (**`false`**/**`null`**). This is an OPTIONAL attribute. If it is missing, the value SHOULD be interpreted as **`false`**.
 
 **title**
-Contains a multilingual representation of the link, as described in [chapter 2](https://github.com/ingokuba/halo-builder/wiki#2-multilingualism). This is an OPTIONAL attribute.
+Contains a multilingual representation of the template, as described in [chapter 2](https://github.com/ingokuba/halo-builder/wiki#2-multilingualism). This is an OPTIONAL attribute.
 
 **properties**
 List of descriptions for the attributes of the object that is sent with the call. This is attribute is REQUIRED and MUST contain at least one element. The elements are of type [Property](https://github.com/ingokuba/halo-builder/wiki/Property).
