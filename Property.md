@@ -12,11 +12,8 @@ Describes the data type of the attribute. Possible values are `STRING`, `BOOLEAN
 **multivalued**
 Boolean flag, which determines whether the attribute is single- or multi-valued. This is an OPTIONAL attribute. If it is missing, the value SHOULD be interpreted as **`false`**.
 
-**regex**
-Regular expression that restricts the value of the attribute. This is an OPTIONAL attribute. If the attribute is of type `DATE`, the expression SHOULD be present and interpreted as a date format according to [[ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)].
-
-**required**
-Boolean flag, which determines whether the attribute is required and thus must always be sent with the call. This is an OPTIONAL attribute. If it is missing, the value SHOULD be interpreted as **`false`**.
+**validations**
+List of checks for the attribute value. This is an OPTIONAL attribute. The client must know how to interpret these checks. The elements are of type [_Validation_](https://github.com/ingokuba/halo-builder/wiki/Validation).
 
 **readOnly**
 Boolean flag, which determines whether the attribute is read-only and therefore should not be editable in the user interface. This is an OPTIONAL attribute. If it is missing, the value SHOULD be interpreted as **`false`**.
@@ -34,7 +31,14 @@ Describes the actions on the complex attribute if it is of type `OBJECT`. This i
 "properties": [
     {
         "name": "fullName",
-        "required": true,
+        "validations": [
+            "name": "required",
+            "value": true,
+            "message": {
+                "en": "Full name is required",
+                "de": "Voller Name ist Pflicht"
+            }
+        ],
         "title": {
             "en": "Full name of the person",
             "de": "Voller Name der Person"
