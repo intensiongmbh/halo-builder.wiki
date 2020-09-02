@@ -5,4 +5,5 @@
    * [[Link]]
    * [[Template]]
    * [[Property]]
+   * [[Validation]]
    * [[Message]]
