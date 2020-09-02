@@ -1,1 +1,1 @@
-:copyright: [Ingo Kuba](https://github.com/ingokuba)
+:copyright: [Ingo Kuba](https://github.com/ingokuba), 2020
